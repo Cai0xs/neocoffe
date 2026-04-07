@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoCoffee - Dashboard de Implementação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h1>NeoCoffee ☕</h1>
+            <span class="subtitle">Monitoramento de Riscos e Eficiência</span>
+        </div>
+        <div class="status-box">
+            <div id="heartbeat-dot" class="dot"></div>
+            <span id="status-text">HARDWARE ONLINE</span>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div id="alerta-emergencia" class="alerta-banner hidden">
+            ⚠️ ALERTA: MOVIMENTO DETECTADO FORA DO HORÁRIO COMERCIAL!
+        </div>
+
+        <section class="grid-cards">
+            <div class="card">
+                <h3>Redução de Perdas</h3>
+                <div class="valor">45%</div>
+                <p>Meta de Rentabilidade</p>
+            </div>
+            
+            <div id="card-temp" class="card">
+                <h3>Temp. Insumos</h3>
+                <div id="temp-valor" class="valor">--°C</div>
+                <p>Limite Crítico: 24.0°C</p>
+            </div>
+
+            <div class="card">
+                <h3>Economia Eco</h3>
+                <div id="eco-valor" class="valor">0L</div>
+                <p>Água Poupada (Mês)</p>
+            </div>
+
+            <div id="card-seguranca" class="card">
+                <h3>Segurança</h3>
+                <div id="seguranca-status" class="valor">OK</div>
+                <p>Integridade do Local</p>
+            </div>
+        </section>
+
+        <section class="demo-area">
+            <button onclick="simularIntrusao()" class="btn-pitch">Simular Intrusão Noturna</button>
+            <button onclick="resetarSistema()" class="btn-reset">Resetar Sistema</button>
+        </section>
+
+        <section class="monitoramento">
+            <h2>Logs de Monitoramento (IoT)</h2>
+            <div class="tabela-wrapper">
+                <table id="tabela-logs">
+                    <thead>
+                        <tr>
+                            <th>Horário</th>
+                            <th>Sensor</th>
+                            <th>Descrição</th>
+                            <th>Ação Tomada</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

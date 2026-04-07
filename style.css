@@ -1,0 +1,75 @@
+:root {
+    --black: #000000;
+    --dark: #121212;
+    --neon-cyan: #00FFFF;
+    --neon-green: #39FF14;
+    --neon-red: #FF3131;
+    --text: #ffffff;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--text);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+.navbar {
+    padding: 1.5rem 2rem;
+    background: var(--dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--neon-cyan);
+    box-shadow: 0 0 15px var(--neon-cyan);
+}
+
+.dot { width: 12px; height: 12px; background: var(--neon-green); border-radius: 50%; box-shadow: 0 0 10px var(--neon-green); }
+
+.container { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--dark);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 5px solid var(--neon-cyan);
+    transition: 0.3s;
+}
+
+.card h3 { color: #888; font-size: 0.8rem; text-transform: uppercase; margin: 0; }
+.valor { font-size: 2.5rem; font-weight: bold; color: var(--neon-cyan); margin: 10px 0; text-shadow: 0 0 8px var(--neon-cyan); }
+
+/* Estilos de Alerta */
+.alerta-banner {
+    background: var(--neon-red);
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    box-shadow: 0 0 20px var(--neon-red);
+    animation: blink 1s infinite;
+}
+
+.critico { border-color: var(--neon-red) !important; box-shadow: 0 0 15px var(--neon-red); }
+
+/* Botões de Pitch */
+.demo-area { margin: 2rem 0; display: flex; gap: 15px; }
+.btn-pitch { background: transparent; border: 1px solid var(--neon-red); color: var(--neon-red); padding: 12px 24px; cursor: pointer; border-radius: 5px; font-weight: bold; transition: 0.3s; }
+.btn-pitch:hover { background: var(--neon-red); color: white; box-shadow: 0 0 20px var(--neon-red); }
+.btn-reset { background: transparent; border: 1px solid #555; color: #555; padding: 12px 24px; cursor: pointer; border-radius: 5px; }
+
+/* Tabela */
+.tabela-wrapper { background: var(--dark); border-radius: 12px; margin-top: 2rem; overflow: hidden; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 1rem; text-align: left; border-bottom: 1px solid #222; }
+th { color: var(--neon-cyan); background: #000; }
+
+.hidden { display: none; }
+@keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.7; } 100% { opacity: 1; } }
